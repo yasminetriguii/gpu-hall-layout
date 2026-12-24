@@ -1,0 +1,337 @@
+# registration 20261224.133505
+baseline grid slots/row (27 22 22 22 22 27) total 142
+baseline rows, segment packing (27 22 22 22 22 27) total 142
+H,915,C,1220,slots,174,rows,7,((1450.0 -1) (3600.0 1) (6650.0 -1) (8800.0 1) (11250.0 -1) (13400.0 1) (15850.0 -1)),ms,234
+H,915,C,1400,slots,174,rows,7,((1450.0 -1) (3600.0 1) (6350.0 -1) (8500.0 1) (11100.0 -1) (13250.0 1) (15850.0 -1)),ms,218
+H,915,C,1500,slots,142,rows,6,((2600.0 -1) (4750.0 1) (7450.0 -1) (9600.0 1) (13150.0 -1) (15300.0 1)),ms,219
+H,915,C,1600,slots,142,rows,6,((2500.0 -1) (4650.0 1) (7450.0 -1) (9600.0 1) (13050.0 -1) (15200.0 1)),ms,219
+H,915,C,1700,slots,142,rows,6,((2400.0 -1) (4550.0 1) (7450.0 -1) (9600.0 1) (12950.0 -1) (15100.0 1)),ms,204
+H,915,C,1800,slots,142,rows,6,((2300.0 -1) (4450.0 1) (7450.0 -1) (9600.0 1) (12850.0 -1) (15000.0 1)),ms,203
+H,915,C,1900,slots,142,rows,6,((2200.0 -1) (4350.0 1) (7450.0 -1) (9600.0 1) (12750.0 -1) (14900.0 1)),ms,203
+H,915,C,2000,slots,125,rows,5,((3600.0 -1) (6400.0 1) (9600.0 -1) (12650.0 1) (15850.0 -1)),ms,219
+H,915,C,2200,slots,125,rows,5,((3600.0 -1) (6200.0 1) (9600.0 -1) (12450.0 1) (15850.0 -1)),ms,203
+H,915,C,2400,slots,125,rows,5,((3600.0 -1) (6000.0 1) (9600.0 -1) (12250.0 1) (15850.0 -1)),ms,203
+H,1200,C,1220,slots,142,rows,6,((2350.0 -1) (4750.0 1) (7200.0 -1) (9600.0 1) (13150.0 -1) (15550.0 1)),ms,218
+H,1200,C,1400,slots,142,rows,6,((2200.0 -1) (4600.0 1) (7200.0 -1) (9600.0 1) (13000.0 -1) (15400.0 1)),ms,219
+H,1200,C,1500,slots,142,rows,6,((2100.0 -1) (4500.0 1) (7200.0 -1) (9600.0 1) (12900.0 -1) (15300.0 1)),ms,219
+H,1200,C,1600,slots,142,rows,6,((2000.0 -1) (4400.0 1) (7200.0 -1) (9600.0 1) (12800.0 -1) (15200.0 1)),ms,219
+H,1200,C,1700,slots,142,rows,6,((1900.0 -1) (4300.0 1) (7200.0 -1) (9600.0 1) (12700.0 -1) (15100.0 1)),ms,203
+H,1200,C,1800,slots,142,rows,6,((1800.0 -1) (4200.0 1) (7200.0 -1) (9600.0 1) (12600.0 -1) (15000.0 1)),ms,219
+H,1200,C,1900,slots,125,rows,5,((3600.0 -1) (6500.0 1) (9600.0 -1) (12500.0 1) (15600.0 -1)),ms,218
+H,1200,C,2000,slots,125,rows,5,((3600.0 -1) (6400.0 1) (9600.0 -1) (12400.0 1) (15600.0 -1)),ms,203
+H,1200,C,2200,slots,125,rows,5,((3600.0 -1) (6200.0 1) (9600.0 -1) (12200.0 1) (15600.0 -1)),ms,204
+H,1200,C,2400,slots,125,rows,5,((3600.0 -1) (6000.0 1) (9600.0 -1) (12000.0 1) (15600.0 -1)),ms,203
+H,1500,C,1220,slots,125,rows,5,((3300.0 1) (6600.0 -1) (9300.0 1) (12850.0 -1) (15550.0 1)),ms,218
+H,1500,C,1400,slots,125,rows,5,((3300.0 1) (6600.0 -1) (9300.0 1) (12700.0 -1) (15400.0 1)),ms,219
+H,1500,C,1500,slots,125,rows,5,((3600.0 -1) (6900.0 1) (9600.0 -1) (12600.0 1) (15300.0 -1)),ms,203
+H,1500,C,1600,slots,125,rows,5,((3600.0 -1) (6800.0 1) (9600.0 -1) (12500.0 1) (15300.0 -1)),ms,203
+H,1500,C,1700,slots,125,rows,5,((3600.0 -1) (6700.0 1) (9600.0 -1) (12400.0 1) (15300.0 -1)),ms,203
+H,1500,C,1800,slots,125,rows,5,((3600.0 -1) (6600.0 1) (9600.0 -1) (12300.0 1) (15300.0 -1)),ms,203
+H,1500,C,1900,slots,125,rows,5,((3600.0 -1) (6400.0 1) (9500.0 -1) (12200.0 1) (15300.0 -1)),ms,203
+H,1500,C,2000,slots,125,rows,5,((3500.0 -1) (6200.0 1) (9400.0 -1) (12100.0 1) (15300.0 -1)),ms,219
+H,1500,C,2200,slots,125,rows,5,((3100.0 -1) (5800.0 1) (9200.0 -1) (11900.0 1) (15300.0 -1)),ms,203
+H,1500,C,2400,slots,125,rows,5,((2700.0 -1) (5400.0 1) (9000.0 -1) (11700.0 1) (15300.0 -1)),ms,203
+A,J=31630,net=(0 34 68 102 1 35 69 103),racks=(7 32 32 32 31)
+B,J=28814.4,net=(16 50 84 118 17 51 85 119),racks=(7 32 32 32 31)
+A,J=31630,net=(0 34 68 102 1 35 69 103),racks=(7 32 32 32 31)
+B,J=28814.4,net=(16 50 84 118 17 51 85 119),racks=(7 32 32 32 31)
+A-net-exact,J=27147.6,net=(0 34 68 102 1 35 69 103),racks=(7 32 32 32 31)
+B-net-exact,J=26173.2,net=(16 50 84 118 17 51 85 119),racks=(7 32 32 32 31)
+ms 312 LB 8182.4
+C seed 11 ms 9718,J=18682,net=(71 27 53 115 28 51 49 50),racks=(7 32 32 32 31)
+C seed 22 ms 8984,J=19222.8,net=(49 0 117 77 71 27 72 73),racks=(7 32 32 32 31)
+C seed 33 ms 12578,J=21176.4,net=(91 141 25 48 26 92 140 113),racks=(7 32 32 32 31)
+# study 20261224.133912
+lower bound 6-row, end trays 8182.4
+C,seed=11,iters=2000,ms=51032,J=19170.8,net=(48 113 69 90 114 92 70 91),racks=(7 32 32 32 31)
+C,seed=22,iters=2000,ms=46000,J=18326.4,net=(0 93 71 53 51 52 49 50),racks=(7 32 32 32 31)
+C,seed=33,iters=2000,ms=52062,J=18083.2,net=(73 94 27 50 71 93 49 72),racks=(7 32 32 32 31)
+D sweep (600.0 23400.0),seed=5,iters=600,ms=17265,J=20124.8,net=(112 26 92 67 68 70 46 69),racks=(7 32 32 32 31)
+D sweep (3000.0 21000.0),seed=5,iters=600,ms=12688,J=14543.6,net=(47 113 69 88 90 89 92 91),racks=(7 32 32 32 31)
+D sweep (4500.0 19500.0),seed=5,iters=600,ms=12125,J=13528.4,net=(111 67 85 45 88 89 86 68),racks=(7 32 32 32 31)
+D sweep (7500.0 16500.0),seed=5,iters=600,ms=16453,J=13358.4,net=(109 55 122 64 59 60 102 57),racks=(7 32 32 32 31)
+D sweep (9000.0 15000.0),seed=5,iters=600,ms=11734,J=11547.6,net=(85 40 57 101 60 62 82 61),racks=(7 32 32 32 31)
+D,seed=11,iters=2000,ms=38797,J=10894.8,net=(79 41 107 85 84 83 86 63),racks=(7 32 32 32 31)
+D,seed=22,iters=2000,ms=46766,J=11408.8,net=(101 85 35 79 80 83 78 102),racks=(7 32 32 32 31)
+D,seed=33,iters=2000,ms=44906,J=10878.8,net=(82 41 85 62 63 84 86 64),racks=(7 32 32 32 31)
+lower bound D 5440.8
+E sweep (600.0 23400.0),seed=5,iters=600,ms=24953,J=18550.4,net=(70 146 46 67 69 119 48 68),racks=(39 32 32 32 31)
+E sweep (3000.0 21000.0),seed=5,iters=600,ms=22094,J=13154,net=(117 144 47 95 118 68 145 69),racks=(39 32 32 32 31)
+E sweep (4500.0 19500.0),seed=5,iters=600,ms=18672,J=12609.2,net=(74 57 102 4 53 55 54 52),racks=(39 32 32 32 31)
+E sweep (7500.0 16500.0),seed=5,iters=600,ms=21781,J=10623.6,net=(86 56 55 104 78 54 79 57),racks=(39 32 32 32 31)
+E sweep (9000.0 15000.0),seed=5,iters=600,ms=20907,J=10113.2,net=(106 62 57 61 59 58 60 56),racks=(39 32 32 32 31)
+E,seed=11,iters=2000,ms=69578,J=9705.6,net=(41 112 86 62 88 87 63 64),racks=(39 32 32 32 31)
+E,seed=22,iters=2000,ms=67203,J=10113.2,net=(106 62 57 61 59 58 60 56),racks=(39 32 32 32 31)
+E,seed=33,iters=2000,ms=60625,J=10113.2,net=(106 62 57 61 59 58 60 56),racks=(39 32 32 32 31)
+lower bound E 5122
+# study done
+rule-of-thumb A,B at trays (600.0 23400.0) J 31630 28814.4
+rule-of-thumb A,B at trays (3000.0 21000.0) J 26098.8 23794.4
+rule-of-thumb A,B at trays (4500.0 19500.0) J 24570.8 22343.2
+rule-of-thumb A,B at trays (7500.0 16500.0) J 23034.8 21959.2
+rule-of-thumb A,B at trays (9000.0 15000.0) J 22933.2 21967.2
+A,R01,Rack to column gap, mm,350,>= 50,PASS
+A,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+A,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+A,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+A,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+A,R06,Front-to-rear or skewed racks,0,= 0,PASS
+A,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+A,R08,Racks with no tray above,0,= 0,PASS
+A,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+A,R10,Longest DGX to leaf cable, m,33.97,<= 50,PASS
+A,R11,DGX to leaf cables over 30 m,111,= 0,FAIL
+A,R12,Peak tray fill, %,11.88,<= 50,PASS
+A,metrics,racks=142,trayJ=31630,installed_m=42459.6,purchased_m=48147,max_any_m=33.97,peak_cables=504,hist=((7.0 . 256) (10.0 . 79) (15.0 . 209) (20.0 . 341) (25.0 . 175) (30.0 . 613) (35.0 . 367))
+B,R01,Rack to column gap, mm,350,>= 50,PASS
+B,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+B,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+B,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+B,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+B,R06,Front-to-rear or skewed racks,0,= 0,PASS
+B,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+B,R08,Racks with no tray above,0,= 0,PASS
+B,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+B,R10,Longest DGX to leaf cable, m,32.17,<= 50,PASS
+B,R11,DGX to leaf cables over 30 m,60,= 0,FAIL
+B,R12,Peak tray fill, %,11.88,<= 50,PASS
+B,metrics,racks=142,trayJ=28814.4,installed_m=39644,purchased_m=44361,max_any_m=35.58,peak_cables=504,hist=((7.0 . 288) (10.0 . 158) (15.0 . 266) (20.0 . 326) (25.0 . 277) (30.0 . 537) (35.0 . 60) (40.0 . 128))
+C,R01,Rack to column gap, mm,350,>= 50,PASS
+C,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+C,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+C,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+C,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+C,R06,Front-to-rear or skewed racks,0,= 0,PASS
+C,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+C,R08,Racks with no tray above,0,= 0,PASS
+C,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+C,R10,Longest DGX to leaf cable, m,29.82,<= 50,PASS
+C,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+C,R12,Peak tray fill, %,14.51,<= 50,PASS
+C,metrics,racks=142,trayJ=18083.2,installed_m=28912.8,purchased_m=34186,max_any_m=29.82,peak_cables=616,hist=((7.0 . 288) (10.0 . 151) (15.0 . 879) (20.0 . 307) (25.0 . 223) (30.0 . 192))
+D,R01,Rack to column gap, mm,350,>= 50,PASS
+D,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+D,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+D,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+D,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+D,R06,Front-to-rear or skewed racks,0,= 0,PASS
+D,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+D,R08,Racks with no tray above,0,= 0,PASS
+D,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+D,R10,Longest DGX to leaf cable, m,21.67,<= 50,PASS
+D,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+D,R12,Peak tray fill, %,13.95,<= 50,PASS
+D,metrics,racks=142,trayJ=10878.8,installed_m=21708.4,purchased_m=25927,max_any_m=21.67,peak_cables=592,hist=((7.0 . 416) (10.0 . 662) (15.0 . 613) (20.0 . 305) (25.0 . 44))
+E,R01,Rack to column gap, mm,50,>= 50,PASS
+E,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+E,R03,Clear depth at rack front, mm,1400,>= 1220,PASS
+E,R04,Clear depth at rack rear, mm,950,>= 915,PASS
+E,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+E,R06,Front-to-rear or skewed racks,0,= 0,PASS
+E,R07,Tray edge to column gap, mm,-400,>= 50,FAIL
+E,R08,Racks with no tray above,0,= 0,PASS
+E,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+E,R10,Longest DGX to leaf cable, m,19.62,<= 50,PASS
+E,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+E,R12,Peak tray fill, %,13.19,<= 50,PASS
+E,metrics,racks=174,trayJ=9705.6,installed_m=20535.2,purchased_m=24918,max_any_m=19.62,peak_cables=560,hist=((7.0 . 304) (10.0 . 867) (15.0 . 652) (20.0 . 217))
+# E: audit rule R07 failed, tray through column; tray offset rule added, re-solving E
+(2350.0 3900.0 7250.0 8800.0 11550.0 13550.0 16750.0)
+E sweep (600.0 23400.0),seed=5,iters=600,ms=20500,J=17358.4,net=(67 146 26 97 70 69 68 119),racks=(39 32 32 32 31)
+E sweep (3000.0 21000.0),seed=5,iters=600,ms=16953,J=13222.4,net=(24 69 94 144 68 47 70 95),racks=(39 32 32 32 31)
+E sweep (4500.0 19500.0),seed=5,iters=600,ms=22156,J=11648,net=(116 45 66 92 69 94 93 67),racks=(39 32 32 32 31)
+E sweep (7500.0 16500.0),seed=5,iters=600,ms=18860,J=11874.8,net=(127 78 139 90 134 111 84 109),racks=(39 32 32 32 31)
+E sweep (9000.0 15000.0),seed=5,iters=600,ms=18641,J=9691.2,net=(85 63 112 41 64 87 86 88),racks=(39 32 32 32 31)
+E,seed=11,iters=2000,ms=58438,J=9653.2,net=(63 80 57 85 84 83 81 82),racks=(39 32 32 32 31)
+E,seed=22,iters=2000,ms=64532,J=9672,net=(85 63 112 41 62 87 88 86),racks=(39 32 32 32 31)
+E,seed=33,iters=2000,ms=72359,J=9691.2,net=(85 63 112 41 64 87 86 88),racks=(39 32 32 32 31)
+lower bound E 5035.6
+# rebuild all options with tray offset rule
+A,R01,Rack to column gap, mm,350,>= 50,PASS
+A,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+A,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+A,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+A,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+A,R06,Front-to-rear or skewed racks,0,= 0,PASS
+A,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+A,R08,Racks with no tray above,0,= 0,PASS
+A,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+A,R10,Longest DGX to leaf cable, m,33.97,<= 50,PASS
+A,R11,DGX to leaf cables over 30 m,111,= 0,FAIL
+A,R12,Peak tray fill, %,11.88,<= 50,PASS
+A,metrics,racks=142,trayJ=31630,installed_m=42459.6,purchased_m=48147,max_any_m=33.97,peak_cables=504,hist=((7.0 . 256) (10.0 . 79) (15.0 . 209) (20.0 . 341) (25.0 . 175) (30.0 . 613) (35.0 . 367))
+B,R01,Rack to column gap, mm,350,>= 50,PASS
+B,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+B,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+B,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+B,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+B,R06,Front-to-rear or skewed racks,0,= 0,PASS
+B,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+B,R08,Racks with no tray above,0,= 0,PASS
+B,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+B,R10,Longest DGX to leaf cable, m,32.17,<= 50,PASS
+B,R11,DGX to leaf cables over 30 m,60,= 0,FAIL
+B,R12,Peak tray fill, %,11.88,<= 50,PASS
+B,metrics,racks=142,trayJ=28814.4,installed_m=39644,purchased_m=44361,max_any_m=35.58,peak_cables=504,hist=((7.0 . 288) (10.0 . 158) (15.0 . 266) (20.0 . 326) (25.0 . 277) (30.0 . 537) (35.0 . 60) (40.0 . 128))
+C,R01,Rack to column gap, mm,350,>= 50,PASS
+C,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+C,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+C,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+C,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+C,R06,Front-to-rear or skewed racks,0,= 0,PASS
+C,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+C,R08,Racks with no tray above,0,= 0,PASS
+C,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+C,R10,Longest DGX to leaf cable, m,29.82,<= 50,PASS
+C,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+C,R12,Peak tray fill, %,14.51,<= 50,PASS
+C,metrics,racks=142,trayJ=18083.2,installed_m=28912.8,purchased_m=34186,max_any_m=29.82,peak_cables=616,hist=((7.0 . 288) (10.0 . 151) (15.0 . 879) (20.0 . 307) (25.0 . 223) (30.0 . 192))
+D,R01,Rack to column gap, mm,350,>= 50,PASS
+D,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+D,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+D,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+D,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+D,R06,Front-to-rear or skewed racks,0,= 0,PASS
+D,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+D,R08,Racks with no tray above,0,= 0,PASS
+D,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+D,R10,Longest DGX to leaf cable, m,21.67,<= 50,PASS
+D,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+D,R12,Peak tray fill, %,13.95,<= 50,PASS
+D,metrics,racks=142,trayJ=10878.8,installed_m=21708.4,purchased_m=25927,max_any_m=21.67,peak_cables=592,hist=((7.0 . 416) (10.0 . 662) (15.0 . 613) (20.0 . 305) (25.0 . 44))
+E,R01,Rack to column gap, mm,50,>= 50,PASS
+E,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+E,R03,Clear depth at rack front, mm,1400,>= 1220,PASS
+E,R04,Clear depth at rack rear, mm,950,>= 915,PASS
+E,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+E,R06,Front-to-rear or skewed racks,0,= 0,PASS
+E,R07,Tray edge to column gap, mm,50,>= 50,PASS
+E,R08,Racks with no tray above,0,= 0,PASS
+E,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+E,R10,Longest DGX to leaf cable, m,17.07,<= 50,PASS
+E,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+E,R12,Peak tray fill, %,12.06,<= 50,PASS
+E,metrics,racks=174,trayJ=9653.2,installed_m=20482.8,purchased_m=24970,max_any_m=17.07,peak_cables=512,hist=((7.0 . 360) (10.0 . 695) (15.0 . 840) (20.0 . 145))
+D,R01,Rack to column gap, mm,350,>= 50,PASS
+D,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+D,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+D,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+D,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+D,R06,Front-to-rear or skewed racks,0,= 0,PASS
+D,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+D,R08,Racks with no tray above,0,= 0,PASS
+D,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+D,R10,Longest DGX to leaf cable, m,21.67,<= 50,PASS
+D,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+D,R12,Peak tray fill, %,13.95,<= 50,PASS
+D,metrics,racks=142,trayJ=10878.8,installed_m=21708.4,purchased_m=25927,max_any_m=21.67,peak_cables=592,hist=((7.0 . 416) (10.0 . 662) (15.0 . 613) (20.0 . 305) (25.0 . 44))
+# tests on OPT-D.dwg
+TEST,drawing as built,R03,1800,expected PASS,audit says PASS,ok
+TEST,front clearance 1220,R03,1220,expected PASS,audit says PASS,ok
+TEST,front clearance 1219,R03,1219,expected FAIL,audit says FAIL,ok
+TEST,rear clearance 915,R04,915,expected PASS,audit says PASS,ok
+TEST,rear clearance 914,R04,914,expected FAIL,audit says FAIL,ok
+TEST,column gap 50,R01,50,expected PASS,audit says PASS,ok
+TEST,column gap 49,R01,49,expected FAIL,audit says FAIL,ok
+TEST,racks touching,R02,0,expected PASS,audit says PASS,ok
+TEST,racks overlap by 1,R02,-1,expected FAIL,audit says FAIL,ok
+TEST,rack turned to face the hot aisle,R06,2,expected FAIL,audit says FAIL,ok
+TEST,one DGX rack deleted,R09,126,expected FAIL,audit says FAIL,ok
+TEST,rack restored,R09,127,expected PASS,audit says PASS,ok
+TEST,cross tray at x 6450, column edge at 6250,R07,50,expected PASS,audit says PASS,ok
+TEST,cross tray at x 6449, column edge at 6250,R07,49,expected FAIL,audit says FAIL,ok
+TEST,cross trays removed, rows disconnected,R10,1000006.02,expected FAIL,audit says FAIL,ok
+TEST,cross trays restored,R10,21.67,expected PASS,audit says PASS,ok
+TEST,tray depth set just above 50% fill,R12,49.98,expected PASS,audit says PASS,ok
+TEST,tray depth set just below,R12,50.02,expected FAIL,audit says FAIL,ok
+TESTS PASSED 18 OF 18
+SWAPCHECK,C,pairs=6937,best change m=0
+SWAPCHECK,D,pairs=6937,best change m=0
+SWAPCHECK,E,pairs=11001,best change m=0
+# sensitivity
+SENS,column=400,1800/1200 slots=150,1600/1200 slots=150,1400/915 slots=178
+SENS,column=500,1800/1200 slots=142,1600/1200 slots=142,1400/915 slots=174
+SENS,column=600,1800/1200 slots=125,1600/1200 slots=125,1400/915 slots=174
+SENS,column=700,1800/1200 slots=125,1600/1200 slots=125,1400/915 slots=142
+SENS,25 mm grid,1800/1200 slots=142,1400/915 slots=174
+A,R01,Rack to column gap, mm,350,>= 50,PASS
+A,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+A,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+A,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+A,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+A,R06,Front-to-rear or skewed racks,0,= 0,PASS
+A,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+A,R08,Racks with no tray above,0,= 0,PASS
+A,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+A,R10,Longest DGX to leaf cable, m,33.97,<= 50,PASS
+A,R11,DGX to leaf cables over 30 m,111,= 0,FAIL
+A,R12,Peak tray fill, %,11.88,<= 50,PASS
+A,metrics,racks=142,trayJ=31630,installed_m=42459.6,purchased_m=48147,max_any_m=33.97,peak_cables=504,hist=((7.0 . 256) (10.0 . 79) (15.0 . 209) (20.0 . 341) (25.0 . 175) (30.0 . 613) (35.0 . 367))
+B,R01,Rack to column gap, mm,350,>= 50,PASS
+B,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+B,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+B,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+B,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+B,R06,Front-to-rear or skewed racks,0,= 0,PASS
+B,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+B,R08,Racks with no tray above,0,= 0,PASS
+B,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+B,R10,Longest DGX to leaf cable, m,32.17,<= 50,PASS
+B,R11,DGX to leaf cables over 30 m,60,= 0,FAIL
+B,R12,Peak tray fill, %,11.88,<= 50,PASS
+B,metrics,racks=142,trayJ=28814.4,installed_m=39644,purchased_m=44361,max_any_m=35.58,peak_cables=504,hist=((7.0 . 288) (10.0 . 158) (15.0 . 266) (20.0 . 326) (25.0 . 277) (30.0 . 537) (35.0 . 60) (40.0 . 128))
+C,R01,Rack to column gap, mm,350,>= 50,PASS
+C,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+C,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+C,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+C,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+C,R06,Front-to-rear or skewed racks,0,= 0,PASS
+C,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+C,R08,Racks with no tray above,0,= 0,PASS
+C,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+C,R10,Longest DGX to leaf cable, m,29.82,<= 50,PASS
+C,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+C,R12,Peak tray fill, %,14.51,<= 50,PASS
+C,metrics,racks=142,trayJ=18083.2,installed_m=28912.8,purchased_m=34186,max_any_m=29.82,peak_cables=616,hist=((7.0 . 288) (10.0 . 151) (15.0 . 879) (20.0 . 307) (25.0 . 223) (30.0 . 192))
+D,R01,Rack to column gap, mm,350,>= 50,PASS
+D,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+D,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+D,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+D,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+D,R06,Front-to-rear or skewed racks,0,= 0,PASS
+D,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+D,R08,Racks with no tray above,0,= 0,PASS
+D,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+D,R10,Longest DGX to leaf cable, m,21.67,<= 50,PASS
+D,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+D,R12,Peak tray fill, %,13.95,<= 50,PASS
+D,metrics,racks=142,trayJ=10878.8,installed_m=21708.4,purchased_m=25927,max_any_m=21.67,peak_cables=592,hist=((7.0 . 416) (10.0 . 662) (15.0 . 613) (20.0 . 305) (25.0 . 44))
+E,R01,Rack to column gap, mm,50,>= 50,PASS
+E,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+E,R03,Clear depth at rack front, mm,1400,>= 1220,PASS
+E,R04,Clear depth at rack rear, mm,950,>= 915,PASS
+E,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+E,R06,Front-to-rear or skewed racks,0,= 0,PASS
+E,R07,Tray edge to column gap, mm,50,>= 50,PASS
+E,R08,Racks with no tray above,0,= 0,PASS
+E,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+E,R10,Longest DGX to leaf cable, m,17.07,<= 50,PASS
+E,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+E,R12,Peak tray fill, %,12.06,<= 50,PASS
+E,metrics,racks=174,trayJ=9653.2,installed_m=20482.8,purchased_m=24970,max_any_m=17.07,peak_cables=512,hist=((7.0 . 360) (10.0 . 695) (15.0 . 840) (20.0 . 145))
+# reopened OPT-D.dwg in a new session, source loaded from disk
+D-reopened,R01,Rack to column gap, mm,350,>= 50,PASS
+D-reopened,R02,Rack to rack overlap gap, mm,0,>= 0,PASS
+D-reopened,R03,Clear depth at rack front, mm,1800,>= 1220,PASS
+D-reopened,R04,Clear depth at rack rear, mm,1200,>= 915,PASS
+D-reopened,R05,Passage beside columns in aisles, mm,950,>= 915,PASS
+D-reopened,R06,Front-to-rear or skewed racks,0,= 0,PASS
+D-reopened,R07,Tray edge to column gap, mm,1100,>= 50,PASS
+D-reopened,R08,Racks with no tray above,0,= 0,PASS
+D-reopened,R09,DGX racks per SU, 32/32/32/31,127,= 127,PASS
+D-reopened,R10,Longest DGX to leaf cable, m,21.67,<= 50,PASS
+D-reopened,R11,DGX to leaf cables over 30 m,0,= 0,PASS
+D-reopened,R12,Peak tray fill, %,13.95,<= 50,PASS
+D-reopened,metrics,racks=142,trayJ=10878.8,installed_m=21708.4,purchased_m=25927,max_any_m=21.67,peak_cables=592,hist=((7.0 . 416) (10.0 . 662) (15.0 . 613) (20.0 . 305) (25.0 . 44))
+D rerun from sweep start, seed=33,J=10878.8,net=(82 41 85 62 63 84 86 64),racks=(7 32 32 32 31)
+dxf bytes 500587
