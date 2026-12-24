@@ -52,11 +52,15 @@ That separation found a real defect. The first version of option E passed the so
 | Path | Contents |
 |---|---|
 | src/ | AutoLISP source. load.lsp loads the rest |
-| drawings/ | Native drawings. DXF files open directly in AutoCAD |
+| drawings/ | AutoCAD 2018 format DXF exports of the hall shell, options A, D and E, and the constrained detail |
 | results/ | Run log, solver output, audit results, link schedule, rack schedule, summary |
 | docs/DATA_DICTIONARY.md | Units, parameters and their sources, layer standard, file columns |
 | docs/screenshots/ | Captures from the working session, with captions |
 | DEVELOPMENT_LOG.md | Decisions, failures and fixes in order |
+
+## Opening the drawings
+
+The option drawings reference the hall as SHELL.dwg. Open drawings/SHELL.dxf first and save it as SHELL.dwg in the same folder, then open an option and reload the reference if the walls are missing. The A1 layout is on the SHEET-A1 tab. Options B and C are not exported here; both are rebuilt by the steps below.
 
 ## Running it
 
