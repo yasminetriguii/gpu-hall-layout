@@ -335,3 +335,9 @@ D-reopened,R12,Peak tray fill, %,13.95,<= 50,PASS
 D-reopened,metrics,racks=142,trayJ=10878.8,installed_m=21708.4,purchased_m=25927,max_any_m=21.67,peak_cables=592,hist=((7.0 . 416) (10.0 . 662) (15.0 . 613) (20.0 . 305) (25.0 . 44))
 D rerun from sweep start, seed=33,J=10878.8,net=(82 41 85 62 63 84 86 64),racks=(7 32 32 32 31)
 dxf bytes 500587
+opened SHELL.dwg and wrote dxf, bytes 156459
+opened OPT-A.dwg and wrote dxf, bytes 502166
+opened OPT-B.dwg and wrote dxf, bytes 502953
+opened OPT-C.dwg and wrote dxf, bytes 501363
+opened OPT-E.dwg and wrote dxf, bytes 561903
+DETAIL constraint test, upper rack y at COLD=1800,1400,1800: 3000,2600,3000
